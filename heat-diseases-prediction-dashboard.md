@@ -1,0 +1,6 @@
+Welcome to the heart-diseases-prediction-dashboard-95 wiki!
+Heart-Disease-Prediction-Dashboard/ │ ├── data/ │ └── heart.csv # Dataset file │ ├── notebooks/ │ └── model_training.ipynb # Model building & evaluation notebook │ ├── models/ │ └── heart_model.pkl # Trained ML model │ ├── app.py # Main dashboard application │ ├── requirements.txt # List of dependencies │ ├── README.md # Project documentation (this file) │ └── assets/ # Images, plots, or CSS files (optional) The Heart Disease Prediction Dashboard is an interactive web application built with Python that helps predict the likelihood of heart disease based on key medical attributes.
+
+Using a trained machine learning model, the dashboard analyzes user input such as age, cholesterol levels, blood pressure, and other health indicators to provide a real-time risk assessment. It also includes visual insights, data analytics, and correlations among various health factors to support better decision-making.
+
+This project demonstrates the integration of data science
